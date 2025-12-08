@@ -1,0 +1,95 @@
+{
+  "timestamp": "2025-12-02T13:01:17.479193",
+  "tolerance_multiplier": 1.5,
+  "markers": {
+    "0": {
+      "center": [
+        567,
+        340
+      ],
+      "id": 4,
+      "expected_id": 4,
+      "size": 47.77490997314453,
+      "tolerance": 35
+    },
+    "1": {
+      "center": [
+        651,
+        267
+      ],
+      "id": 3,
+      "expected_id": 3,
+      "size": 47.00535583496094,
+      "tolerance": 35
+    },
+    "2": {
+      "center": [
+        654,
+        336
+      ],
+      "id": 8,
+      "expected_id": 8,
+      "size": 46.071693420410156,
+      "tolerance": 34
+    },
+    "3": {
+      "center": [
+        572,
+        271
+      ],
+      "id": 6,
+      "expected_id": 6,
+      "size": 45.51559829711914,
+      "tolerance": 34
+    },
+    "4": {
+      "center": [
+        575,
+        200
+      ],
+      "id": 7,
+      "expected_id": 7,
+      "size": 43.26392364501953,
+      "tolerance": 32
+    },
+    "5": {
+      "center": [
+        652,
+        200
+      ],
+      "id": 2,
+      "expected_id": 2,
+      "size": 41.75944519042969,
+      "tolerance": 31
+    },
+    "6": {
+      "center": [
+        578,
+        139
+      ],
+      "id": 5,
+      "expected_id": 5,
+      "size": 40.27092361450195,
+      "tolerance": 30
+    },
+    "7": {
+      "center": [
+        653,
+        136
+      ],
+      "id": 1,
+      "expected_id": 1,
+      "size": 40.03989791870117,
+      "tolerance": 30
+    }
+  },
+  "position_assignments": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": []
+  }
+}
